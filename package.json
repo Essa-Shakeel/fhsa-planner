@@ -1,0 +1,14 @@
+{
+  "name": "fhsa-planner",
+  "version": "1.0.0",
+  "description": "Plan First Home Savings Account contributions, carry-forward and the tax refund, year by year.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/fhsa-planner/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

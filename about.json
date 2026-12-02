@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Works out FHSA room each year, with the 8,000 annual limit and carry-forward of unused room",
+    "Caps contributions at the 40,000 lifetime limit and the 15-year account life",
+    "Shows the tax refund from deductions at your marginal rate",
+    "Projects the FHSA balance at your purchase year",
+    "Adds the RRSP Home Buyers' Plan, up to 60,000, to the down-payment budget"
+  ],
+  "how": "Room in a year is `min(8,000 + carry-forward, lifetime room left)`, where carry-forward is last year's unused room up to 8,000. Refund is `contributions x marginal rate`. Balance at purchase is `sum of contribution x (1 + r)^(purchase year - year)`. The down-payment budget is `FHSA balance + min(60,000, RRSP balance)`.",
+  "topics": ["fhsa", "first-home", "canada", "personal-finance", "tax"]
+}
